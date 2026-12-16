@@ -1,0 +1,19 @@
+{
+    "require": {
+        "php": ">=8.0",
+        "yourname/pizza-lib": "*"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../pizza-lib"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
